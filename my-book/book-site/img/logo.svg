@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="neon" x1="0" x2="1">
+      <stop offset="0%" stop-color="#00e0ff"/>
+      <stop offset="100%" stop-color="#ff2ac1"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="20" fill="#071021" />
+  <g transform="translate(18, 14)">
+    <path d="M42 0 L84 30 L84 82 L42 112 L0 82 L0 30 Z" fill="url(#neon)" opacity="0.18"></path>
+    <path d="M42 8 L78 34 L78 74 L42 100 L6 74 L6 34 Z" fill="#01050a" stroke="url(#neon)" stroke-width="3"/>
+  </g>
+  <text x="50%" y="105" text-anchor="middle" fill="url(#neon)" font-size="10" font-family="Orbitron,Arial">PHYSICAL AI</text>
+</svg>
